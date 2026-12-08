@@ -6,3 +6,4 @@ Políticas de privacidade dos aplicativos do Lyfe Systems Lab (UFPR), publicadas
 - Luna: https://fellipegabriel.github.io/politicas-de-privacidade/luna.html
 - RespiraJá: https://fellipegabriel.github.io/politicas-de-privacidade/respiraja.html
 - Memento: https://fellipegabriel.github.io/politicas-de-privacidade/memento.html
+- ColpoCare: https://fellipegabriel.github.io/politicas-de-privacidade/colpocare.html
